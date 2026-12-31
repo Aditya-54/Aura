@@ -2,6 +2,14 @@
 
 A calm, beat-reactive late-night music visualizer for **Spotify**.
 
+<table>
+  <tr>
+    <td><img src="screenshots/anime-run.jpg" alt="Anime Run with synced lyrics and album-art colors" width="100%" /></td>
+    <td><img src="screenshots/twilight-meteor.jpg" alt="Twilight Meteor scene with Halo visualizer" width="100%" /></td>
+    <td><img src="screenshots/hd-audio-fx.jpg" alt="Beat and HD Earphone Audio FX panel" width="100%" /></td>
+  </tr>
+</table>
+
 ## What’s Inside
 - **11 animated scenes** — Aurora, Rainy Window, Galaxy, Fireflies, Ocean Waves, Neon Pulse, Starfield, Sakura Night, Twilight Meteor, Anime Run, Night Train
 - **Real-time beat & bass FX** — Bars, Halo, Wave, beat ripples, Goosebump FX, live BPM meters
