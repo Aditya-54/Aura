@@ -1,0 +1,14 @@
+node_modules
+server/node_modules
+dist
+.env
+.env.local
+*.log
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.tsbuildinfo
+public/__aura_audio_frames.json
+.DS_Store
+Thumbs.db
